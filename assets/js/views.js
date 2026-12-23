@@ -1,8 +1,10 @@
-/* counter.js: the view counter in the status bar.
+/* views.js: the view counter in the status bar.
 
    GitHub Pages can't count visits by itself, so this uses Abacus, a free counting service
    (https://abacus.jasoncameron.dev). Every visit to the live site adds one.
-   Opening the site on your own computer shows the number but doesn't add to it. */
+   Opening the site on your own computer shows the number but doesn't add to it.
+
+   Don't call this file counter.js. Many ad blockers stop any file with that name, and the views disappear. */
 Site.startCounter = async function () {
   const LIVE = "portfolio.dannywyne.com";   // only visits here are counted
   const KEY = "portfolio.dannywyne.com/views";

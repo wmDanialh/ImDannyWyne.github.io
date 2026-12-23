@@ -27,7 +27,7 @@ assets/
   js/sections.js         Draws each section
   js/terminal.js         The terminal and its commands
   js/background.js       The moving circuit
-  js/counter.js          The view counter
+  js/views.js            The view counter (ad blockers stop files named counter.js)
   js/helpers.js          Small tools the other scripts share
   images/                profile, projects, badges, education, share.png
   files/                 cv, apk

@@ -91,6 +91,6 @@
   clock();
   setInterval(clock, 10000);
 
-  Site.startCounter();
+  if (Site.startCounter) Site.startCounter();   // missing when an ad blocker stops views.js
   if (location.hash.length > 1) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 })();
