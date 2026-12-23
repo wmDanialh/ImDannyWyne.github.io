@@ -33,37 +33,53 @@
     projects(out, { projects }) {
       const folders = [...new Set(projects.map((p) => p.type || "Other"))];
       const tree = h("nav", { class: "tree", "aria-label": "Projects" });
-      const files = h("div", {});
+      const files = h("div", { class: "files" });
 
+      /* The list on the left, one folder per type. It scrolls when it's longer than the box. */
       for (const folder of folders) {
         tree.append(h("p", {}, folder.toLowerCase().replace(/\s+/g, "-") + "/"));
         for (const p of projects.filter((q) => (q.type || "Other") === folder)) {
           tree.append(h("button", { type: "button", "data-id": p.id, onclick: () => open(p.id) }, p.id, h("span", {}, extension(p))));
-          files.append(h("article", { class: "file", "data-id": p.id },
-            h("div", { class: "shot" }, p.image && h("img", { src: p.image, alt: `${p.title} screenshot`, loading: "lazy" })),
-            h("div", { class: "file-text" },
-              h("h3", {}, p.title),
-              h("p", {}, p.description),
-              p.stack.length > 0 && h("p", { class: "stack" }, p.stack.join(", ")),
-              h("p", { class: "links" },
-                p.live && link(p.live, "Open the site"),
-                p.code && link(p.code, "View the code"),
-                p.download && link(p.download, /\.apk$|drive\.google/i.test(p.download) ? "Download the Android app" : "Download")))));
         }
       }
+      const count = h("p", { class: "tree-count" }, `${plural(folders.length, "folder")}, ${plural(projects.length, "project")}`);
+      tree.append(count);
+
+      /* The projects themselves. Phones have no list on the left, so they show the first few and a button for the rest. */
+      const FIRST = 6;
+      projects.forEach((p, n) => files.append(h("article", { class: "file" + (n < FIRST ? "" : " later"), "data-id": p.id },
+        h("div", { class: "shot" }, p.image && h("img", { src: p.image, alt: `${p.title} screenshot`, loading: "lazy" })),
+        h("div", { class: "file-text" },
+          h("h3", {}, p.title),
+          h("p", {}, p.description),
+          p.stack.length > 0 && h("p", { class: "stack" }, p.stack.join(", ")),
+          h("p", { class: "links" },
+            p.live && link(p.live, "Open the site"),
+            p.code && link(p.code, "View the code"),
+            p.download && link(p.download, /\.apk$|drive\.google/i.test(p.download) ? "Download the Android app" : "Download"))))));
+      const more = h("button", { type: "button", class: "btn more", onclick() { showAll(); files.children[FIRST].querySelector("a")?.focus({ preventScroll: true }); } }, `Show all ${projects.length} projects`);
+      function showAll() { files.classList.remove("short"); more.remove(); }
 
       function open(id) {
-        for (const el of tree.querySelectorAll("button")) el.dataset.id === id ? el.setAttribute("aria-current", "true") : el.removeAttribute("aria-current");
         for (const el of files.children) el.classList.toggle("open", el.dataset.id === id);
+        for (const el of tree.querySelectorAll("button")) {
+          if (el.dataset.id !== id) { el.removeAttribute("aria-current"); continue; }
+          el.setAttribute("aria-current", "true");
+          // In a long list, scroll just enough to show the chosen one between the folder name and the count.
+          const highest = el.offsetTop - 34, lowest = el.offsetTop + el.offsetHeight + count.offsetHeight - tree.clientHeight;
+          tree.scrollTop = Math.max(lowest, Math.min(highest, tree.scrollTop));
+        }
       }
       /* Used by the terminal's "open" command. */
       Site.openProject = function (id) {
         open(id);
         const card = files.querySelector(`[data-id="${CSS.escape(id)}"]`);
+        if (card.matches(".short .later")) showAll();
         (tree.offsetParent ? document.getElementById("projects") : card).scrollIntoView();
       };
 
       out.append(h("div", { class: "ide" }, tree, files));
+      if (projects.length > FIRST) { files.classList.add("short"); out.append(more); }
       if (projects.length) open(projects[0].id);
     },
 

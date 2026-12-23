@@ -43,8 +43,12 @@ main, .colophon { width: min(var(--width), 100% - 40px); margin: 0 auto; }
 
 /* projects */
 .ide { display: grid; grid-template-columns: 236px minmax(0, 1fr); min-height: 560px; border: 1px solid var(--line); border-radius: 6px; background: rgb(var(--window) / .86); overflow: hidden; }
-.tree { padding: 16px 0; border-right: 1px solid var(--line); font-size: 14px; }
-.tree p { padding: 4px 18px; color: var(--dim); }
+/* "contain: size" keeps a long list from stretching the box, so the list scrolls inside it instead. */
+.tree { position: relative; display: flex; flex-direction: column; contain: size; overflow-y: auto; border-right: 1px solid var(--line); font-size: 14px; scroll-padding: 40px 0 48px; scrollbar-width: thin; scrollbar-color: var(--dim) transparent; }
+.tree::before { content: ""; height: 12px; }
+.tree::before, .tree > * { flex: none; }
+.tree p { position: sticky; z-index: 1; top: 0; padding: 5px 18px; color: var(--dim); background: rgb(var(--window)); }
+.tree .tree-count { top: auto; bottom: 0; margin-top: auto; padding: 9px 18px; border-top: 1px solid var(--line); font-size: 13px; }
 .tree button { display: block; width: 100%; padding: 6px 12px 6px 34px; text-align: left; }
 .tree button span { color: var(--dim); }
 .tree button:hover { background: rgba(var(--circuit), .06); }
@@ -58,6 +62,7 @@ main, .colophon { width: min(var(--width), 100% - 40px); margin: 0 auto; }
 .file h3 + p { margin: 8px 0 14px; max-width: 70ch; }
 .stack { color: var(--num); font-size: 14px; }
 .links { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 16px; }
+.more { display: none; }
 
 /* experience */
 .log { position: relative; }
@@ -144,6 +149,8 @@ main, .colophon { width: min(var(--width), 100% - 40px); margin: 0 auto; }
   .tree { display: none; }
   .file { display: grid; border: 1px solid var(--line); background: rgb(var(--window) / .86); }
   .file + .file { margin-top: 18px; }
+  .short .later { display: none; }
+  .more { display: inline-flex; margin-top: 18px; }
   .rows > li { grid-template-columns: 40px minmax(0, 1fr) auto; grid-template-areas: "badge name go" "badge from from" "badge date date"; gap: 0 14px; padding: 12px 0; }
   .rows .date { grid-area: date; } .rows .badge, .rows .nobadge { grid-area: badge; align-self: start; margin-top: 3px; } .rows .name { grid-area: name; } .rows .from { grid-area: from; } .rows .go { grid-area: go; align-self: start; }
 }
