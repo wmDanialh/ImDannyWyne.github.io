@@ -1,0 +1,247 @@
+[
+  {
+    "group": "Languages",
+    "items": [
+      {
+        "name": "Java",
+        "level": 2
+      },
+      {
+        "name": "Python",
+        "level": 2
+      },
+      {
+        "name": "C++",
+        "level": 1
+      },
+      {
+        "name": "C",
+        "level": 1
+      },
+      {
+        "name": "PHP",
+        "level": 1
+      },
+      {
+        "name": "JavaScript",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "group": "Web and mobile",
+    "items": [
+      {
+        "name": "HTML / CSS",
+        "level": 3
+      },
+      {
+        "name": "Flutter",
+        "level": 2
+      },
+      {
+        "name": "Vue 3",
+        "level": 1
+      },
+      {
+        "name": "React",
+        "level": 1
+      },
+      {
+        "name": "Android (Java)",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "group": "Databases",
+    "items": [
+      {
+        "name": "Firebase",
+        "level": 2
+      },
+      {
+        "name": "MySQL",
+        "level": 1
+      },
+      {
+        "name": "SQL Server",
+        "level": 1
+      },
+      {
+        "name": "SQLite",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "group": "Data",
+    "items": [
+      {
+        "name": "Anaconda Navigator",
+        "level": 2
+      },
+      {
+        "name": "Data visualisation",
+        "level": 2
+      },
+      {
+        "name": "pandas / NumPy",
+        "level": 1
+      },
+      {
+        "name": "SQL / BigQuery",
+        "level": 1
+      },
+      {
+        "name": "Power BI / Tableau",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "group": "AI",
+    "items": [
+      {
+        "name": "Generative AI and LLMs",
+        "level": 3
+      },
+      {
+        "name": "NLP (Hugging Face)",
+        "level": 2
+      },
+      {
+        "name": "Automation with n8n",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "group": "Networking",
+    "items": [
+      {
+        "name": "Troubleshooting and Wireshark",
+        "level": 2
+      },
+      {
+        "name": "TCP/IP, DNS, DHCP",
+        "level": 2
+      },
+      {
+        "name": "LAN, WAN and wireless",
+        "level": 2
+      },
+      {
+        "name": "Switches and access points",
+        "level": 2
+      },
+      {
+        "name": "VPN and firewall",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "group": "IT support",
+    "items": [
+      {
+        "name": "Active Directory",
+        "level": 3
+      },
+      {
+        "name": "Windows installation",
+        "level": 3
+      },
+      {
+        "name": "Hardware and software support",
+        "level": 3
+      },
+      {
+        "name": "Level 1 and 2 user support",
+        "level": 3
+      },
+      {
+        "name": "IT asset management",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "group": "Tools",
+    "items": [
+      {
+        "name": "VS Code",
+        "level": 0
+      },
+      {
+        "name": "Android Studio",
+        "level": 0
+      },
+      {
+        "name": "GitHub",
+        "level": 0
+      },
+      {
+        "name": "XAMPP",
+        "level": 0
+      },
+      {
+        "name": "PuTTY",
+        "level": 0
+      },
+      {
+        "name": "Tera Term",
+        "level": 0
+      },
+      {
+        "name": "Packet Tracer",
+        "level": 0
+      },
+      {
+        "name": "Microsoft 365",
+        "level": 0
+      },
+      {
+        "name": "Visio",
+        "level": 0
+      },
+      {
+        "name": "Project",
+        "level": 0
+      },
+      {
+        "name": "Canva",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "group": "Photo and video",
+    "items": [
+      {
+        "name": "Sony Vegas",
+        "level": 2
+      },
+      {
+        "name": "Event and corporate photography",
+        "level": 2
+      },
+      {
+        "name": "Adobe Photoshop",
+        "level": 2
+      },
+      {
+        "name": "Video editing",
+        "level": 1
+      },
+      {
+        "name": "Lighting and composition",
+        "level": 0
+      },
+      {
+        "name": "DSLR and mirrorless cameras",
+        "level": 0
+      }
+    ]
+  }
+]

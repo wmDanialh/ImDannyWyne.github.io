@@ -1,0 +1,122 @@
+[
+  {
+    "name": "IBM and ISC2 Cybersecurity Specialist Professional Certificate",
+    "issuer": "IBM, ISC2, Coursera",
+    "date": "2026-03-30",
+    "category": "Cybersecurity",
+    "badge": "assets/images/badges/ibm-isc2-cybersecurity-specialist.webp",
+    "url": "https://coursera.org/share/eb83ff553a1d94c542cd214f8bcf34fd"
+  },
+  {
+    "name": "Certified in Cybersecurity Specialization",
+    "issuer": "ISC2, Coursera",
+    "date": "2026-03-30",
+    "category": "Cybersecurity",
+    "badge": "assets/images/badges/isc2.webp",
+    "url": "https://coursera.org/share/f35fcec773a6e7220d71983a38f41ea9"
+  },
+  {
+    "name": "IBM Cybersecurity Analyst Professional Certificate",
+    "issuer": "IBM, Coursera",
+    "date": "2026-03-30",
+    "category": "Cybersecurity",
+    "badge": "assets/images/badges/ibm-cybersecurity-analyst.webp",
+    "url": "https://coursera.org/share/88fbf4d90140858607ac2fcd15b11c16"
+  },
+  {
+    "name": "Security Analyst Fundamentals Specialization",
+    "issuer": "IBM, Coursera",
+    "date": "2026-03-30",
+    "category": "Cybersecurity",
+    "badge": "assets/images/badges/ibm-security-analyst-fundamentals.webp",
+    "url": "https://coursera.org/share/7cf7648b8b10083a30791185e2a11b84"
+  },
+  {
+    "name": "IT Fundamentals for Cybersecurity Specialization",
+    "issuer": "IBM, Coursera",
+    "date": "2026-03-29",
+    "category": "Cybersecurity",
+    "badge": "assets/images/badges/ibm-it-fundamentals-cybersecurity.webp",
+    "url": "https://coursera.org/share/9a00398fb7f488c8fc71b19797544aeb"
+  },
+  {
+    "name": "Cybersecurity Fundamentals Specialization",
+    "issuer": "IBM, Coursera",
+    "date": "2026-03-29",
+    "category": "Cybersecurity",
+    "badge": "assets/images/badges/ibm.webp",
+    "url": "https://coursera.org/share/d28f28797537f2665133933da9b3d424"
+  },
+  {
+    "name": "Google Data Analytics Professional Certificate",
+    "issuer": "Google, Coursera",
+    "date": "2026-02-23",
+    "category": "Data",
+    "badge": "assets/images/badges/google-data-analytics.webp",
+    "url": "https://coursera.org/share/0f72d49a6c04a17047d66c8606349d95"
+  },
+  {
+    "name": "Foundational C# with Microsoft Certification",
+    "issuer": "freeCodeCamp",
+    "date": "2026-02-08",
+    "category": "Programming",
+    "badge": "assets/images/badges/freecodecamp.webp",
+    "url": "https://www.freecodecamp.org/certification/dannywyne/foundational-c-sharp-with-microsoft"
+  },
+  {
+    "name": "IBM IT Support Professional Certificate",
+    "issuer": "IBM, Coursera",
+    "date": "2026-01-26",
+    "category": "IT support",
+    "badge": "assets/images/badges/ibm-it-support.webp",
+    "url": "https://coursera.org/share/401b80d2ffaf5bcdd857cba0404e41d1"
+  },
+  {
+    "name": "Google Cybersecurity Professional Certificate",
+    "issuer": "Google, Coursera",
+    "date": "2026-01-11",
+    "category": "Cybersecurity",
+    "badge": "assets/images/badges/google-cybersecurity.webp",
+    "url": "https://coursera.org/share/1a975f45103f756cca5c47299effb741"
+  },
+  {
+    "name": "Cloud Deployments",
+    "issuer": "Intel",
+    "date": "2026-01-08",
+    "category": "Cloud",
+    "badge": "assets/images/badges/intel-cloud-deployments.webp",
+    "url": "https://www.credly.com/badges/fd33096e-467a-4d1d-9313-13bcec898d8d/public_url"
+  },
+  {
+    "name": "Google IT Support Professional Certificate",
+    "issuer": "Google, Coursera",
+    "date": "2026-01-05",
+    "category": "IT support",
+    "badge": "assets/images/badges/google-it-support.webp",
+    "url": "https://coursera.org/share/83d13b3fc09f993fc428ab581d5406a4"
+  },
+  {
+    "name": "Web Development Fundamentals",
+    "issuer": "IBM SkillsBuild, Credly",
+    "date": "2026-01-02",
+    "category": "Programming",
+    "badge": "assets/images/badges/ibm-web-development-fundamentals.webp",
+    "url": "https://www.credly.com/badges/339fa2eb-7b80-4f19-9bcf-01e6e877f35f"
+  },
+  {
+    "name": "PCEP Certified Entry-Level Python Programmer",
+    "issuer": "Python Institute",
+    "date": "2023-05-09",
+    "category": "Programming",
+    "badge": "assets/images/badges/pcep.webp",
+    "url": "https://www.credly.com/badges/d90bee11-e5a0-4cfa-8186-049142160c77/public_url"
+  },
+  {
+    "name": "Full Stack Engineer Professional Certificate",
+    "issuer": "Codecademy",
+    "date": "",
+    "category": "Programming",
+    "badge": "",
+    "url": ""
+  }
+]

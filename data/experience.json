@@ -1,0 +1,100 @@
+[
+  {
+    "role": "Assistant Information Technology Officer",
+    "company": "State Economic Planning Division, Pahang State Secretary",
+    "start": "2025-10",
+    "end": "",
+    "points": [
+      "Responsible for developing new programs for a computer-based system.",
+      "Responsible for expanding existing computer systems to meet current needs.",
+      "Responsible for upgrading, maintaining systems and providing technical assistance to users.",
+      "Assisting in the implementation of departmental ICT projects including the preparation of project progress reports.",
+      "Managing the storage of departmental-related documents systematically and securely.",
+      "Coordinating the development of the departmental database.",
+      "Assisting in coordinating committee meetings and programs established for the implementation of departmental projects."
+    ],
+    "tags": [
+      "System Maintenance",
+      "IT Support",
+      "Database Management",
+      "Project Coordination"
+    ]
+  },
+  {
+    "role": "Resident Engineer",
+    "company": "FK Technology Sdn. Bhd.",
+    "start": "2024-06",
+    "end": "2025-10",
+    "points": [
+      "Provided both first and second-level ICT support, specializing in network and internet infrastructure.",
+      "Focused on the maintenance and troubleshooting of switches and access points, ensuring reliable network connectivity and performance.",
+      "Managed and optimized network infrastructure, including LAN, WAN, and wireless networks, to minimize downtime and enhance system efficiency.",
+      "Assisted in ICT asset management, ensuring the efficient use and upkeep of hardware and software resources."
+    ],
+    "tags": [
+      "Network Infrastructure",
+      "LAN/WAN",
+      "Hardware Troubleshooting",
+      "ICT Asset Management"
+    ]
+  },
+  {
+    "role": "Associate Field Service Engineer",
+    "company": "CTC Global Sdn. Bhd.",
+    "start": "2023-08",
+    "end": "2024-05",
+    "points": [
+      "Provided on-site support for desktop hardware, desktop applications, email, printers and networks, including break/fix troubleshooting and resolution.",
+      "Installed, de-installed, configured and supported MS Windows and users' applications, and performed preventive maintenance.",
+      "Carried out project roll-outs and installations, ensuring successful implementation within schedule.",
+      "Ensured SLAs were met and customer satisfaction achieved."
+    ],
+    "tags": [
+      "On-site Support",
+      "Windows OS",
+      "Preventive Maintenance",
+      "SLA Management"
+    ]
+  },
+  {
+    "role": "Computer Technician & Salesman",
+    "company": "Ezycomp Network Kuantan Sdn. Bhd.",
+    "start": "2022-09",
+    "end": "2023-01",
+    "points": [
+      "Provided technical support and sales assistance for computer hardware and software products.",
+      "Performed system installations, upgrades, and maintenance on client sites.",
+      "Conducted inventory management and ensured optimal stock levels of IT equipment.",
+      "Assisted customers in selecting appropriate hardware and software solutions based on their needs."
+    ],
+    "tags": [
+      "IT Support",
+      "Technician",
+      "Sales",
+      "Technical Support",
+      "Inventory Management",
+      "Customer Service"
+    ]
+  },
+  {
+    "role": "Computer Technician Internship (Industrial Training)",
+    "company": "Pusat Komputer Bukit Sagu Enterprise (BSSE) Sdn. Bhd.",
+    "start": "2020-11",
+    "end": "2021-03",
+    "points": [
+      "Performed system installations, upgrades, and maintenance on client sites.",
+      "Conducted inventory management and ensured optimal stock levels of IT equipment.",
+      "Assisted customers in selecting appropriate hardware and software solutions based on their needs.",
+      "Managed end-to-end production from concept to delivery."
+    ],
+    "tags": [
+      "IT Support",
+      "Technician",
+      "Sales",
+      "Technical Support",
+      "Inventory Management",
+      "Customer Service",
+      "Prebuild Custom PC"
+    ]
+  }
+]

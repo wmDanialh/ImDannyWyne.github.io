@@ -1,0 +1,33 @@
+{
+  "name": "Wan Mohd Danial Hakim\nWan Naenmuddin",
+  "nickname": "Danny Wyne",
+  "roles": [
+    "Assistant Information Technology Officer",
+    "IT Support Specialist",
+    "Full Stack Developer",
+    "Programmer",
+    "Data Analyst"
+  ],
+  "location": "Pahang, Malaysia",
+  "available": true,
+  "availableText": "Available for opportunities",
+  "about": [
+    "I'm an Assistant Information Technology Officer in the State Economic Planning Division at the Pahang State Secretary's office. I develop and maintain the division's systems, coordinate its database and help the people who use them.",
+    "Before this I looked after networks and computers at FK Technology and CTC Global: switches, access points, LAN and WAN, Windows machines and on-site repairs. I also build websites and mobile apps in Flutter and Java.",
+    "When I'm not coding, I'm exploring new technology, contributing to open source or taking photos."
+  ],
+  "photo": "assets/images/profile/profile.jpg",
+  "cv": "",
+  "contactText": "I'm always open to discussing new projects, creative ideas or opportunities. Whether you have a project in mind or just want to talk tech, my inbox is open.",
+  "email": "wanmohddanialhakim@gmail.com",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/wmDanialh"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://my.linkedin.com/in/wanmohddanialhakim"
+    }
+  ]
+}

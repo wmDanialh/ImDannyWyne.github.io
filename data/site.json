@@ -1,0 +1,35 @@
+{
+  "title": "Danny Wyne | IT Support Specialist",
+  "description": "Portfolio of Wan Mohd Danial Hakim Wan Naenmuddin (Danny Wyne), software engineer and IT specialist in Pahang, Malaysia: projects, work experience, skills and certificates.",
+  "showSkillLevels": true,
+  "sections": [
+    {
+      "id": "about",
+      "show": true
+    },
+    {
+      "id": "projects",
+      "show": true
+    },
+    {
+      "id": "experience",
+      "show": true
+    },
+    {
+      "id": "skills",
+      "show": true
+    },
+    {
+      "id": "certs",
+      "show": true
+    },
+    {
+      "id": "education",
+      "show": true
+    },
+    {
+      "id": "contact",
+      "show": true
+    }
+  ]
+}

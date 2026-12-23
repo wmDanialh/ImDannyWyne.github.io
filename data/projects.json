@@ -1,0 +1,91 @@
+[
+  {
+    "id": "portfolio",
+    "title": "Portfolio Website",
+    "type": "Web",
+    "description": "The site you're on. Plain HTML, CSS and JavaScript with no framework: an animated circuit background, a terminal you can type in, and content kept in JSON files that I edit through a small local editor.",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "image": "assets/images/projects/portfolio.webp",
+    "live": "https://portfolio.dannywyne.com/",
+    "code": "https://github.com/wmDanialh/ImDannyWyne.github.io",
+    "download": ""
+  },
+  {
+    "id": "thepost",
+    "title": "ThePost Flutter Mobile App",
+    "type": "Mobile",
+    "description": "A mobile application for posting and sharing content, featuring a user-friendly interface and seamless integration with Firebase for authentication and data storage.",
+    "stack": [
+      "Flutter",
+      "Firebase"
+    ],
+    "image": "assets/images/projects/thepost.webp",
+    "live": "",
+    "code": "https://github.com/wmDanialh/ThePost",
+    "download": "https://drive.google.com/file/d/1Mmpo70Y0MK4s_TanEHgN6MO6yxv7CgYA/view"
+  },
+  {
+    "id": "feedme-user",
+    "title": "FeedMe Android Mobile App (User Dashboard)",
+    "type": "Mobile",
+    "description": "A mobile application for ordering food from local restaurants, featuring a user-friendly interface and seamless payment integration.",
+    "stack": [
+      "Android Java",
+      "Firebase",
+      "PayPal SDK"
+    ],
+    "image": "assets/images/projects/feedme-user.webp",
+    "live": "",
+    "code": "https://github.com/wmDanialh/G03_39-FEED-ME-APP",
+    "download": "https://drive.google.com/file/d/1gqRqqmJZJFY0QdGLFGOLQEkIy4AjQftc/view"
+  },
+  {
+    "id": "feedme-admin",
+    "title": "FeedMe Android Mobile App (Admin Dashboard)",
+    "type": "Mobile",
+    "description": "A mobile application for restaurant staff to manage orders, track deliveries, and update menu items, featuring a user-friendly interface and seamless integration with Firebase for authentication and data storage.",
+    "stack": [
+      "Android Java",
+      "Firebase",
+      "PayPal SDK"
+    ],
+    "image": "assets/images/projects/feedme-admin.webp",
+    "live": "",
+    "code": "https://github.com/wmDanialh/G03_39-FEED-ME-APP-STAFF-ADMIN",
+    "download": "assets/files/apk/FeedMeAdminStaff.apk"
+  },
+  {
+    "id": "taming-sari",
+    "title": "Taming Sari Engineering & Services Sdn. Bhd.",
+    "type": "Web",
+    "description": "A company website for Taming Sari Engineering & Services Sdn. Bhd., with pages for its services, projects, team and contact details.",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "image": "assets/images/projects/taming-sari.webp",
+    "live": "https://wmdanialh.github.io/tamingsarilogistics.github.io/",
+    "code": "https://github.com/wmDanialh/tamingsarilogistics.github.io",
+    "download": ""
+  },
+  {
+    "id": "fella-design",
+    "title": "Fella Design Website",
+    "type": "Web",
+    "description": "UI/UX design for a furniture shop website, built in Wix. It has new arrivals, prices and collections you browse by room.",
+    "stack": [
+      "Wix",
+      "UI/UX",
+      "Design"
+    ],
+    "image": "assets/images/projects/fella-design.webp",
+    "live": "https://lightsaberdda.wixsite.com/felladesign",
+    "code": "",
+    "download": ""
+  }
+]

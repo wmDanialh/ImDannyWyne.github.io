@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Certificate Professional in Python Certification and Application in Data Analytics",
+    "school": "Pahang Skills Development Centre (PSDC)",
+    "start": "",
+    "end": "2023",
+    "image": "assets/images/education/psdc.webp"
+  },
+  {
+    "title": "Diploma in Computer Science (Information Technology)",
+    "school": "Universiti Teknologi Malaysia (UTM)",
+    "start": "2018",
+    "end": "2021",
+    "image": "assets/images/education/utm.webp"
+  }
+]

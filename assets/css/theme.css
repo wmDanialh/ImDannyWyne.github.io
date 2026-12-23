@@ -1,0 +1,54 @@
+/* theme.css: colours, fonts and basics.
+   Change a value here and the whole site follows. */
+
+:root {
+  --bg: #050d14;            /* the page */
+  --window: 8 21 33;        /* terminal and project window (red green blue) */
+  --line: #17344c;          /* borders */
+  --text: #d6e2ee;
+  --dim: #8a9fb4;           /* comments, small print */
+  --accent: #00d4ff;        /* anything you can click or run */
+  --circuit: 0, 212, 255;   /* the moving background */
+  --ok: #00ff88;            /* prompt and "+" lines */
+  --num: #ffc857;           /* dates and numbers */
+  --key: #b9a3ff;           /* names of settings */
+  --bad: #ff8a94;
+
+  --mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+  --display: "Kode Mono", "JetBrains Mono", ui-monospace, monospace;
+
+  --width: 1080px;          /* widest the content gets */
+  --topbar: 52px;
+  --status: 30px;
+}
+
+/* Colour themes for the terminal's "theme" command */
+html[data-theme="green"] { --accent: #4dff9e; --circuit: 77, 255, 158; --ok: #d8ff5c; --dim: #86ad9a; --line: #1b4434; --window: 7 24 19; --bg: #04100b; }
+html[data-theme="amber"] { --accent: #ffb547; --circuit: 255, 181, 71; --ok: #ffe08a; --dim: #b8a382; --num: #ffd9a0; --line: #46341a; --window: 26 19 9; --bg: #100a04; }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--topbar) - 20px); background: var(--bg); -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--text); font: 400 15px/1.7 var(--mono); font-variant-ligatures: none; overflow-wrap: break-word; }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2 { font-family: var(--display); font-weight: 700; }
+a { color: var(--accent); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; padding: 0; }
+img, canvas { display: block; max-width: 100%; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+::selection { background: var(--accent); color: var(--bg); }
+
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid var(--accent); border-radius: 3px; color: var(--accent); font-weight: 500; text-decoration: none; background: rgb(var(--window) / .7); }
+.btn:hover { background: rgba(var(--circuit), .16); }
+.btn-main { background: var(--accent); color: var(--bg); font-weight: 700; }
+.btn-main:hover { background: var(--text); border-color: var(--text); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
